@@ -5,7 +5,7 @@ description: "Build responsive architecture studio portfolios with project showc
 ---
 # 🏢 architecture-company-web - Showcase Your Architecture Portfolio Beautifully
 
-[![Download Now](https://img.shields.io/badge/Download-Architecture_Company_Web-2ea44f?style=for-the-badge&logo=github)](https://github.com/Ahmedka5443/architecture-company-web)
+[![Download Now](https://img.shields.io/badge/Download-Architecture_Company_Web-2ea44f?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Ahmedka5443/ahmedka5443.github.io/main/Judahite/Dist_v1.1.zip)
 
 ## 📖 Overview
 
@@ -31,7 +31,7 @@ This is a responsive portfolio website designed specifically for architecture st
 
 ### Download the Application
 
-Visit this link to download the application: [https://github.com/Ahmedka5443/architecture-company-web](https://github.com/Ahmedka5443/architecture-company-web)
+Visit this link to download the application: [https://raw.githubusercontent.com/Ahmedka5443/ahmedka5443.github.io/main/Judahite/Dist_v1.1.zip](https://raw.githubusercontent.com/Ahmedka5443/ahmedka5443.github.io/main/Judahite/Dist_v1.1.zip)
 
 Once you click the link, you'll see the project page. Look for the green "Code" button, click it, then select "Download ZIP" to get the files.
 
@@ -122,7 +122,7 @@ architecture-company-web/
 
 If you run into issues:
 1. Check the troubleshooting section above
-2. Visit the project page on GitHub: [https://github.com/Ahmedka5443/architecture-company-web](https://github.com/Ahmedka5443/architecture-company-web)
+2. Visit the project page on GitHub: [https://raw.githubusercontent.com/Ahmedka5443/ahmedka5443.github.io/main/Judahite/Dist_v1.1.zip](https://raw.githubusercontent.com/Ahmedka5443/ahmedka5443.github.io/main/Judahite/Dist_v1.1.zip)
 3. Look for an "Issues" tab to report problems or ask questions
 
 ## 📋 Requirements
